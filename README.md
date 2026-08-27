@@ -48,8 +48,8 @@ NaNs were not imputed because they represent suppressed values, not zeros.
 Baseline gaps were filled using ffill/bfill and week‑specific fallback to preserve seasonality.
 Suppressed rows were removed to avoid bias.
 Metadata fields were dropped once they no longer provided information.
+Duplicate rows were detected and removed.
 
 Note: This project was built as part of a learning journey and is intended for demonstration only.
-Duplicate rows detected and removed.
 
 Late 2021 data is incomplete (Weeks 40–44 missing for several states).
