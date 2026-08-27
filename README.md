@@ -49,7 +49,6 @@ Baseline gaps were filled using ffill/bfill and week‑specific fallback to pres
 Suppressed rows were removed to avoid bias.
 Metadata fields were dropped once they no longer provided information.
 Duplicate rows were detected and removed.
+Late 2021 data is incomplete (Weeks 40–44 are missing for several states).
 
 Note: This project was built as part of a learning journey and is intended for demonstration only.
-
-Late 2021 data is incomplete (Weeks 40–44 missing for several states).
